@@ -1,0 +1,8 @@
+2026-07-17 23:53:15,687 [ERROR] queuectl.worker (worker.py:221) - Job 1 failed and exhausted all retries (1/1). Moved to Dead Letter Queue.
+2026-07-17 23:53:16,341 [INFO] queuectl.worker (worker.py:201) - Job 1 completed successfully in 0.06s.
+2026-07-17 23:53:16,431 [WARNING] queuectl.worker (worker.py:213) - Job 1 failed (attempt 1/2). Retrying at 2026-07-17T18:23:18.431016+00:00.
+2026-07-17 23:53:17,498 [WARNING] queuectl.worker (worker.py:154) - Job 1 execution timed out (limit: 1s). Killing process...
+2026-07-17 23:53:21,619 [WARNING] queuectl.worker (worker.py:213) - Job 1 failed (attempt 1/3). Retrying at 2026-07-17T18:23:23.619416+00:00.
+2026-07-17 23:53:21,677 [INFO] queuectl.worker (worker.py:123) - Job 1 released back to pending.
+C:\Users\tanma\AppData\Local\Programs\Python\Python313\python.exe: can't open file 'C:\\Users\\tanma\\OneDrive\\Desktop\\flam project\\queuectl\\queuectl.py': [Errno 2] No such file or directory
+C:\Users\tanma\AppData\Local\Programs\Python\Python313\python.exe: can't open file 'C:\\Users\\tanma\\OneDrive\\Desktop\\flam project\\queuectl\\queuectl.py': [Errno 2] No such file or directory
